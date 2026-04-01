@@ -1,0 +1,108 @@
+/* New Theme Theme */
+/* Created by: Unknown */
+/* Version: 1.0.0 */
+
+.theme-light {
+  /* Base Colors */
+  --color-base-00: #ffffff;
+  --color-base-05: #fcfcfc;
+  --color-base-10: #fafafa;
+  --color-base-20: #f6f6f6;
+  --color-base-25: #e3e3e3;
+  --color-base-30: #e0e0e0;
+  --color-base-35: #d4d4d4;
+  --color-base-40: #bdbdbd;
+  --color-base-50: #ababab;
+  --color-base-60: #707070;
+  --color-base-70: #5c5c5c;
+  --color-base-100: #222222;
+
+  /* Accent Colors */
+  --accent-h: 337;
+  --accent-s: 90%;
+  --accent-l: 50%;
+  --color-accent: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+
+}
+
+.theme-dark {
+  /* Base Colors */
+  --color-base-00: #1e1e1e;
+  --color-base-05: #212121;
+  --color-base-10: #242424;
+  --color-base-20: #262626;
+  --color-base-25: #2a2a2a;
+  --color-base-30: #363636;
+  --color-base-35: #3f3f3f;
+  --color-base-40: #555555;
+  --color-base-50: #666666;
+  --color-base-60: #999999;
+  --color-base-70: #b3b3b3;
+  --color-base-100: #dadada;
+
+  /* Accent Colors */
+  --accent-h: 337;
+  --accent-s: 90%;
+  --accent-l: 50%;
+  --color-accent: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+
+
+  /* Obsidian Variable Overrides */
+  --background-primary: #181b28;
+  --background-primary-alt: #1e2031;
+  --background-secondary: #1e2031;
+  --background-modifier-hover: #f20d65;
+  --background-modifier-border: #474c60;
+  --text-normal: #ffffff;
+  --text-highlight-bg: #f20d65;
+  --interactive-normal: #181b28;
+  --tab-background-active: #181b28;
+  --tab-text-color: #474c60;
+  --tab-container-background: #1e2031;
+  --status-bar-background: #f20d65;
+  --status-bar-text-color: #ffffff;
+  --ribbon-background: #1e2031;
+  --modal-background: #1e2031;
+  --tab-text-color-active: #ffffff;
+  --nav-item-background-hover: #181b28;
+  --nav-item-background-selected: #f20d65;
+  --nav-item-color-selected: #ffffff;
+  --nav-item-color: #ffffff;
+  --interactive-hover: #181b28;
+  
+  --blockquote-background-color: #2e192e;
+  --blockquote-color: #ffffff;
+  
+  --hr-color: #891fff;
+  --file-explorer-background: #1e2031;
+  
+  /* Graph plugin */
+  --graph-text: #ffffff;
+  --graph-line: #474c60;
+  --graph-node: #f20d63;
+  --graph-node-unresolved: #891fff;
+  
+  /* Calendar plugin */
+  --calendar-background: #181b28;
+  --calendar-today-background: #1e2031;
+  --calendar-event-background: #f20d63;
+  
+  /* Searchp plugin */
+  --search-icon-color: #891fff;
+  --search-clear-button-color: #f20d63;
+  --search-result-background: #474c60;
+  
+  /* Code Block */
+  --code-important: #891fff;
+  --code-operator: #ffffff;
+  --code-property: #f20d63;
+  --code-punctuation: #ffffff;
+  --code-string: #891fff;
+  --code-keyword: #f20d63;
+  --code-function: #ffffff;
+  --code-comment: #474c60;
+  
+  /* Title bar */
+  --titlebar-background-focused: #1e2031;
+  --titlebar-background: #1e2031;
+}
